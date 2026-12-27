@@ -1,15 +1,12 @@
 {
-    "iq_trajectory": [
-        100.15,
-        100.3,
-        100.45,
-        100.6,
-        100.75,
-        100.9,
-        101.05,
-        101.2,
-        101.35,
-        101.5,
-        101.65
-    ]
+  "entries": [
+    {
+      "epoch": 22,
+      "evidence_hash": "e2fa3eb773cabcecb327cb82d560895853d25100509f650164f26014d1061e93",
+      "input_count": 3,
+      "output_score": 0.53884208,
+      "timestamp_utc": "2026-12-27T19:32:58.792701+00:00"
+    }
+  ],
+  "schema": "cortex.ledger.v1"
 }

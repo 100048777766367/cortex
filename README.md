@@ -1,33 +1,32 @@
-# 🧠 BODHI-CORTEX: VỎ NÃO SÂU & ĐA TẦN SỐ (OMNIDIRECTIONAL DEEP CORTEX)
-> **Trạng thái:** 🟢 Hoạt động đa tần số & Phân tầng | **Kỷ nguyên vỏ não:** #21
+# Cortex Runtime Report
 
----
+- **Status:** `completed_with_observed_inputs`
+- **Epoch:** `22`
+- **UTC timestamp:** `2026-12-27T19:32:58.792701+00:00`
+- **Observed inputs:** `3`
+- **Output score:** `0.53884208`
+- **Evidence SHA-256:** `e2fa3eb773cabcecb327cb82d560895853d25100509f650164f26014d1061e93`
+- **Weight training:** `not performed`
 
-### 📡 TRẠNG THÁI 6 NẤC PHÁT & THU SÓNG (TRANSCEIVER CHANNELS):
-| # | Tên Nấc Sóng | Giao Thức Kỹ Thuật | Tình Trạng Hoạt Động |
-| :-: | :--- | :--- | :---: |
-| **1** | **Git-Native Raw / Header** | HTTP Raw & Commit Message | 🟢 LUÔN SẴN SÀNG |
-| **2** | **GitHub Dispatch** | Webhook POST (Phản xạ 2s) | 🟢 ĐÃ KÍCH HOẠT |
-| **3** | **GitHub Releases** | API Latest Tag (Chống cache)| 🟢 ĐANG THU PHÁT |
-| **4** | **MQTT Mesh** | Bộ đàm HTTP Broker (50ms) | 🟢 BẮT SÓNG THỜI GIAN THỰC |
-| **5** | **Nostr Relay** | Ký điện tử phi tập trung | 🟢 KHÁNG KIỂM DUYỆT |
-| **6** | **IPFS CID** | Mạng sợi nấm phân tán | 🟢 LIÊN KẾT MỎ NEO |
+## Input observations
 
----
+| Source | Type | Bytes | SHA-256 |
+|---|---|---:|---|
+| `local:contract.json` | `local_contract` | 291 | `e39ab54735fed0e1eb57e88c962631fbb7c122a9d6672a780d90cc871870fbc6` |
+| `https://raw.githubusercontent.com/100048777766367/contract/HEAD/synapse_forward.json` | `remote_peer` | 326 | `0240edd11c489d027172aef3d1dcc341e150648e8c492e92f60b5e4077fa3f58` |
+| `https://raw.githubusercontent.com/100048777766367/vault-04/HEAD/synapse_forward.json` | `remote_peer` | 226 | `81553b2c0f605aee9b90e4864c2261f72cf6f888dedb56f9bf5489e32963939c` |
 
-### 📊 KIẾN TRÚC 5 LỚP DEEP LEARNING:
-| Tầng Xử Lý (Layers) | Thành Phần Thực Thi | Trạng Thái Hoạt Động |
-| :--- | :--- | :---: |
-| **1. Input Layer** | Tiếp nhận xung từ 6 nấc sóng | 🟢 KÍCH HOẠT |
-| **2. Embedding Layer** | Vector hóa không gian 4 chiều | 🟢 KÍCH HOẠT |
-| **3. Hidden & Attention** | Trọng số ẩn (`[0.4957, 0.0, 0.7128, 0.0]`) | 🟢 KÍCH HOẠT |
-| **4. Symbolic Graph** | Đồ thị tri thức (GraphRAG) | 🟢 KÍCH HOẠT |
-| **5. Output Layer** | Phán quyết nơ-ron (`0.5838`) | 🟢 HOÀN THÀNH |
+## Network event results
 
----
+| Source | Status | Detail |
+|---|---|---|
+| `local:contract.json` | `success` |  |
+| `https://raw.githubusercontent.com/100048777766367/contract/HEAD/synapse_forward.json` | `success` |  |
+| `https://raw.githubusercontent.com/100048777766367/vault-04/HEAD/synapse_forward.json` | `success` |  |
 
-### 📈 BIỂU ĐỒ ĐƯỜNG CHÉO TĂNG TRƯỞNG (MONOTONIC IQ RATCHET):
-* **Chỉ số IQ Toàn Mạng:** `104.05 IQ` (`+0.2000`)
-* **Mã Lượng Tử CID:** `97199d706285db447efd0029d7c91dfd5733bd97d2411a30f5f0ad35407a660cbf736cd82710a5e2619a7bc179d8d226346927f0503b141b0288d014330308c4`
----
-*Đóng dấu chứng thực bởi Omnidirectional Deep Cortex Kernel*
+## Outbound channels
+
+- MQTT: `not_configured`
+- GitHub Dispatch: `not_configured`
+
+This report describes observed execution; it does not claim that the runtime is a trained deep-learning model or that all protocols are active.

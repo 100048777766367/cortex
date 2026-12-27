@@ -1,8 +1,10 @@
 {
-    "hidden_layers_weights": [
-        0.558,
-        -0.442,
-        0.858,
-        -0.142
-    ]
+  "hidden_layers_weights": [
+    0.558,
+    -0.442,
+    0.858,
+    -0.142
+  ],
+  "schema": "cortex.weights.v1",
+  "training_status": "not_trained"
 }
