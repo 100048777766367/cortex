@@ -1,6 +1,6 @@
 {
-  "evidence_hash": "a7c01c2df8263a169ad4971ce81f6070425c4d470c047369b9a3eab262bf40b6",
-  "generation_epoch": 24,
+  "evidence_hash": "8c5fa3198125ff2b288e755f49837ca114a9f4a0713299993d724f0e177f5353",
+  "generation_epoch": 25,
   "input_count": 3,
   "network_events": [
     {
@@ -28,6 +28,6 @@
   "output_score": 0.53884208,
   "schema": "cortex.state.v1",
   "status": "completed_with_observed_inputs",
-  "timestamp_utc": "2026-12-28T07:16:38.918399+00:00",
+  "timestamp_utc": "2026-12-28T19:22:29.685506+00:00",
   "weights_updated": false
 }
