@@ -6,6 +6,13 @@
       "input_count": 3,
       "output_score": 0.53884208,
       "timestamp_utc": "2026-12-27T19:32:58.792701+00:00"
+    },
+    {
+      "epoch": 23,
+      "evidence_hash": "09bd7c7dad7ccd6ea2b1aa55fb4613ec9be90b5841e59a79ea4ddbacec057f70",
+      "input_count": 3,
+      "output_score": 0.53884208,
+      "timestamp_utc": "2026-12-28T00:10:24.671771+00:00"
     }
   ],
   "schema": "cortex.ledger.v1"
