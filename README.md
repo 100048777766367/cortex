@@ -1,11 +1,11 @@
 # Cortex Runtime Report
 
 - **Status:** `completed_with_observed_inputs`
-- **Epoch:** `26`
-- **UTC timestamp:** `2026-12-29T03:10:18.443958+00:00`
+- **Epoch:** `27`
+- **UTC timestamp:** `2026-12-29T12:58:11.695636+00:00`
 - **Observed inputs:** `3`
 - **Output score:** `0.53884208`
-- **Evidence SHA-256:** `b23878bbcdae84d601057933c6282d298353c7bbd6db9a87d5c911a780db8400`
+- **Evidence SHA-256:** `ba6773960e648c3865632e6acc334fbe0ce7c6c7267c4187c7b753c0d688e92c`
 - **Weight training:** `not performed`
 
 ## Input observations
@@ -13,8 +13,8 @@
 | Source | Type | Bytes | SHA-256 |
 |---|---|---:|---|
 | `local:contract.json` | `local_contract` | 291 | `e39ab54735fed0e1eb57e88c962631fbb7c122a9d6672a780d90cc871870fbc6` |
-| `https://raw.githubusercontent.com/100048777766367/contract/HEAD/synapse_forward.json` | `remote_peer` | 326 | `8b4453463ca24913081858c4c8734ed470627efbad422c039d435e61c876fcc6` |
-| `https://raw.githubusercontent.com/100048777766367/vault-04/HEAD/synapse_forward.json` | `remote_peer` | 226 | `3537cc3aa7398e631becffadee767183792cd3cdb405c52f8330df17a805630b` |
+| `https://raw.githubusercontent.com/100048777766367/contract/HEAD/synapse_forward.json` | `remote_peer` | 326 | `31e85d59c77d665dc6cb1eebba995c2bf1fd64c2551cbf43589d597951c80f77` |
+| `https://raw.githubusercontent.com/100048777766367/vault-04/HEAD/synapse_forward.json` | `remote_peer` | 226 | `6f50704238f4ca493dba19e6a2675119da1330ca4883ac91e2bd57be401da310` |
 
 ## Network event results
 
