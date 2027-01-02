@@ -104,6 +104,13 @@
       "input_count": 3,
       "output_score": 0.53884208,
       "timestamp_utc": "2027-01-01T22:24:47.955735+00:00"
+    },
+    {
+      "epoch": 37,
+      "evidence_hash": "b4aeafbd6491746902cae41ad0227c3b36ab297fb3ccac00ceb519939f047b27",
+      "input_count": 3,
+      "output_score": 0.53884208,
+      "timestamp_utc": "2027-01-02T06:57:55.333007+00:00"
     }
   ],
   "schema": "cortex.ledger.v1"
